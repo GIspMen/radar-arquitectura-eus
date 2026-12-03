@@ -1,7 +1,83 @@
 {
-  "ultima_actualizacion": "2026-12-02 08:48",
-  "total_registros": 3864,
+  "ultima_actualizacion": "2026-12-03 08:41",
+  "total_registros": 3868,
   "licitaciones": [
+    {
+      "id": "000063/2026-CMENOR",
+      "titulo": "Asistencia juridica para estudio, sector suz 1r vicios, de la corrección de error material en ficha del pgou y anteproyecto de actuacion prioritaria",
+      "organismo": "Ayuntamiento de Portugalete",
+      "territorio": "Bizkaia",
+      "tipo": "Urbanismo y Planeamiento",
+      "cpv": "71200000",
+      "estado": "Adjudicada",
+      "estado_oficial": "Adjudicación provisional / definitiva",
+      "es_menor": true,
+      "fecha": "2026-12-01",
+      "fecha_limite": "",
+      "pbl": 12000.0,
+      "adjudicacion": 12000.0,
+      "baja": 0.0,
+      "adjudicatario": "PEREZ SASIA FALCES, S.L.",
+      "licitadores": 1,
+      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/asistencia-juridica-estudio-sector-suz-1r-vicios-correccion-error-material-ficha-del-pgou-y-anteproyecto-actuacion-prioritaria/webkpe00-kpesimpc/es/"
+    },
+    {
+      "id": "43-1/26",
+      "titulo": "Servicio para la redacción del proyecto de ejecución de la obra de climatización de los módulos F y G de la Academia Vasca de Policía y Emergencias",
+      "organismo": "Gobierno Vasco",
+      "territorio": "Euskadi (Autonómico)",
+      "tipo": "Redacción de Proyecto",
+      "cpv": "71242000",
+      "estado": "Adjudicada",
+      "estado_oficial": "Adjudicación provisional / definitiva",
+      "es_menor": true,
+      "fecha": "2026-12-01",
+      "fecha_limite": "",
+      "pbl": 14000.0,
+      "adjudicacion": 14000.0,
+      "baja": 0.0,
+      "adjudicatario": "PROYECTOS Y DESARROLLOS XORTU, S.L.P.",
+      "licitadores": 3,
+      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-redaccion-del-proyecto-ejecucion-obra-climatizacion-modulos-f-y-g-academia-vasca-policia-y-emergencias/webkpe00-kpesimpc/es/"
+    },
+    {
+      "id": "A02/26-O/PE",
+      "titulo": "Ejecución de las obras contenidas en el ?Proyecto de ejecución del edificio de oficinas del polo MUBIL en el ámbito AU ?ZU.08 Eskuzaitzeta? de San Sebastián?, de fecha octubre de 2026, redactado por KREAN, S.COOP.",
+      "organismo": "Diputación Foral de Gipuzkoa",
+      "territorio": "Gipuzkoa",
+      "tipo": "Redacción de Proyecto",
+      "cpv": "71200000",
+      "estado": "En plazo",
+      "estado_oficial": "Abierto / Plazo de presentación",
+      "es_menor": false,
+      "fecha": "2026-12-01",
+      "fecha_limite": "2026-12-28",
+      "pbl": 5873622.84,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
+      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/ejecucion-obras-contenidas-proyecto-ejecucion-del-edificio-oficinas-del-polo-mubil-ambito-au-zu-08-eskuzaitzeta-san-sebastian-fecha-octubre-2026-redactado-krean-s-coop/webkpe00-kpesimpc/es/"
+    },
+    {
+      "id": "2026/02343",
+      "titulo": "Redacción de proyecto de ejecución para la reforma interior de cocina del Hospital San Eloy de la OSI Barakaldo Sestao",
+      "organismo": "OSAKIDETZA - Servicio Vasco de Salud",
+      "territorio": "Bizkaia",
+      "tipo": "Redacción de Proyecto",
+      "cpv": "71242000",
+      "estado": "Adjudicada",
+      "estado_oficial": "Adjudicación provisional / definitiva",
+      "es_menor": true,
+      "fecha": "2026-12-01",
+      "fecha_limite": "",
+      "pbl": 9100.0,
+      "adjudicacion": 9100.0,
+      "baja": 0.0,
+      "adjudicatario": "STUDIO3E ARQUITECTOS S&amp;M10 SLP",
+      "licitadores": 1,
+      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-ejecucion-reforma-interior-cocina-del-hospital-san-eloy-osi-barakaldo-sestao/webkpe00-kpesimpc/es/"
+    },
     {
       "id": "088/26",
       "titulo": "Contratación, por lotes, de los servicios de asistencia técnica en los ámbitos de obras y arquitectura, ingeniería energética y de instalaciones, e ingeniería en telecomunicaciones en actividades de gestión y mantenimiento de edificios y actividades",
@@ -940,7 +1016,7 @@
       "territorio": "Bizkaia",
       "tipo": "Redacción de Proyecto",
       "cpv": "71242000",
-      "estado": "En plazo",
+      "estado": "En evaluación",
       "estado_oficial": "Abierto / Plazo de presentación",
       "es_menor": false,
       "fecha": "2026-11-17",
@@ -978,7 +1054,7 @@
       "territorio": "Álava",
       "tipo": "Dirección de Obra",
       "cpv": "71242000",
-      "estado": "En plazo",
+      "estado": "En evaluación",
       "estado_oficial": "Abierto / Plazo de presentación",
       "es_menor": false,
       "fecha": "2026-11-17",
@@ -987,7 +1063,7 @@
       "adjudicacion": null,
       "baja": null,
       "adjudicatario": null,
-      "licitadores": null,
+      "licitadores": 4,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-redaccion-del-proyecto-ejecucion-direccion-facultativa-obras-y-coordinacion-seguridad-y-salud-obras-mejora-del-saneamiento-antonana-alava/webkpe00-kpesimpc/es/"
     },
     {
@@ -997,7 +1073,7 @@
       "territorio": "Gipuzkoa",
       "tipo": "Redacción de Proyecto",
       "cpv": "71200000",
-      "estado": "En plazo",
+      "estado": "En evaluación",
       "estado_oficial": "Abierto / Plazo de presentación",
       "es_menor": false,
       "fecha": "2026-11-17",
@@ -1006,7 +1082,7 @@
       "adjudicacion": null,
       "baja": null,
       "adjudicatario": null,
-      "licitadores": null,
+      "licitadores": 8,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-del-estudio-alternativas-y-anteproyecto-creacion-zona-juegos-agua-irun/webkpe00-kpesimpc/es/"
     },
     {
@@ -1054,7 +1130,7 @@
       "territorio": "Gipuzkoa",
       "tipo": "Dirección de Obra",
       "cpv": "71200000",
-      "estado": "En plazo",
+      "estado": "En evaluación",
       "estado_oficial": "Abierto / Plazo de presentación",
       "es_menor": false,
       "fecha": "2026-11-16",
@@ -1063,7 +1139,7 @@
       "adjudicacion": null,
       "baja": null,
       "adjudicatario": null,
-      "licitadores": null,
+      "licitadores": 1,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/direccion-facultativa-y-coordinacion-seguridad-y-salud-obras-sustitucion-del-cesped-natural-cesped-artificial-y-renovacion-del-campo-futbol-hondartza/webkpe00-kpesimpc/es/"
     },
     {
@@ -2289,15 +2365,15 @@
       "territorio": "Euskadi (Autonómico)",
       "tipo": "Asistencia Técnica",
       "cpv": "71210000",
-      "estado": "En evaluación",
+      "estado": "Adjudicada",
       "estado_oficial": "Anuncio en estudio / Plazo cerrado",
       "es_menor": false,
       "fecha": "2026-10-27",
       "fecha_limite": "2026-11-11",
       "pbl": 58110.0,
-      "adjudicacion": null,
-      "baja": null,
-      "adjudicatario": null,
+      "adjudicacion": 49393.5,
+      "baja": 15.0,
+      "adjudicatario": "PROYECTOS Y DESARROLLOS XORTU, S.L.P.",
       "licitadores": 1,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-consultoria-arquitectura-urbanismo-planificacion-y-gestion-inmuebles-gestionar-gogora/webkpe00-kpesimpc/es/"
     },
@@ -5595,15 +5671,15 @@
       "territorio": "Bizkaia",
       "tipo": "Dirección de Obra",
       "cpv": "71520000",
-      "estado": "En evaluación",
+      "estado": "Adjudicada",
       "estado_oficial": "Anuncio en estudio / Plazo cerrado",
       "es_menor": false,
       "fecha": "2026-08-04",
       "fecha_limite": "2026-08-26",
       "pbl": 99750.0,
-      "adjudicacion": null,
-      "baja": null,
-      "adjudicatario": null,
+      "adjudicacion": 81800.0,
+      "baja": 17.99,
+      "adjudicatario": "ARTURO GARCIA MARTINEZ DE BAROJA",
       "licitadores": 3,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-ejecucion-y-direccion-facultativa-obras-capitania-euskadiko-kirol-portuak-puerto-bermeo/webkpe00-kpesimpc/es/"
     },
@@ -5627,7 +5703,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/el-objeto-del-contrato-es-ejecucion-primera-fase-del-proyecto-reforma-del-polideportivo-municipal-derio-que-aborda-vestibulo-acceso-y-espacios-adyacentes-fin-mejorar-su-funcionalidad-accesibilidad-eficiencia-energetica-e-imagen-arquitectonica-asi-como-ad/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "3629354718467147609",
+      "id": "2786131237816564945",
       "titulo": "Redaccion de proyecto y dirección de obra, instalaciones acuaticas Ipurua 2.",
       "organismo": "Ayuntamiento de Eibar",
       "territorio": "Gipuzkoa",
@@ -10662,7 +10738,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/ejecucion-obras-previstas-memoria-tecnica-del-proyecto-ejecucion-ikaslab-olamendi-lhi-legazpi/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "1563113969283029293",
+      "id": "4871990765453777773",
       "titulo": "Asistencia técnica planificación y dirección de obra Proyecto DVB-T2",
       "organismo": "ITELAZPI, S.A.",
       "territorio": "Euskadi (Autonómico)",
@@ -13968,7 +14044,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/obras-del-proyecto-ejecucion-remodelacion-campo-futbol-herrera/expjaso681789/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "6963703002745972036",
+      "id": "1470252129818441912",
       "titulo": "Proyecto de urbanización de Okendo Alde",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -13987,7 +14063,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/proyecto-urbanizacion-okendo-alde/expapjaso679461/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "8977215921195096578",
+      "id": "5576548453713106652",
       "titulo": "Redacción de la modificación del Plan General de Ordenación Urbana para el ámbito Cuarteles Loiola",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -14956,7 +15032,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-traduccion-del-castellano-al-euskera-serie-documentos-relativos-al-nuevo-plan-general-ordenacion-urbana-vitoria-gasteiz/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "517529312588439684",
+      "id": "546246453422280602",
       "titulo": "Asistencia técnica redacción de proyectos de Seguridad Vial y Mejora Red Foral Carreteras de Bizkaia",
       "organismo": "Diputación Foral de Bizkaia",
       "territorio": "Bizkaia",
@@ -14975,7 +15051,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/asistencia-tecnica-redaccion-proyectos-seguridad-vial-y-mejora-red-foral-carreteras-bizkaia/expapjaso675355/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "2190565695667184646",
+      "id": "4590826161141445316",
       "titulo": "Asistencia técnica Elaboración documentos de Planeamiento II Red Foral Carreteras de Bizkaia 2026-28",
       "organismo": "Diputación Foral de Bizkaia",
       "territorio": "Bizkaia",
@@ -14994,7 +15070,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/asistencia-tecnica-elaboracion-documentos-planeamiento-ii-red-foral-carreteras-bizkaia-2026-28/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "951881790748569665",
+      "id": "4855363167097582670",
       "titulo": "Asistencia técnica redacción de proyectos de construcción en la red foral de carreteras de Bizkaia.",
       "organismo": "Diputación Foral de Bizkaia",
       "territorio": "Bizkaia",
@@ -18319,7 +18395,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/ejecucion-obras-urbanizacion-del-proyecto-urbanizacion-del-subambito-2-salburua-2-fase-2-del-programa-actuacion-urbanizadora-del-plan-equipamiento-y-vivienda-pau-salburua-y-zabalgana-del-pgou-vitoria-gasteiz/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "513150590544567908",
+      "id": "773142206228962914",
       "titulo": "PROYECTO BÁSICO, ACTIVIDAD EJECUCIÓN DIRECCIÓN OBRA EDIFICO ANEXO AL COMPLEJO PISCINAS",
       "organismo": "Ayuntamiento de Sopela",
       "territorio": "Bizkaia",
@@ -20580,7 +20656,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/direccion-ejecucion-obra-parte-arquitecto-tecnico-o-aparejador-y-coordinacion-seguridad-y-salud-obra-8-viviendas-y-local-comercial-calle-nueva-dentro-21-23-vitoria-gasteiz/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "5842872394958350965",
+      "id": "1986273181693079084",
       "titulo": "Redacción de proyecto básico para la construcción de un edificio que albergue una nueva bilbioteca y aulario",
       "organismo": "Ayuntamiento de Sopela",
       "territorio": "Bizkaia",
@@ -28430,7 +28506,7 @@
       "id": "2025/006",
       "titulo": "Inserción de anuncio en Deia de aprobación inicial de Plan Especial de Ordenación Urbana UA6.",
       "organismo": "Ayuntamiento de Lezama",
-      "territorio": "Bizkaia",
+      "territorio": "Euskadi (Autonómico)",
       "tipo": "Urbanismo y Planeamiento",
       "cpv": "71200000",
       "estado": "Adjudicada",
@@ -28438,18 +28514,18 @@
       "es_menor": true,
       "fecha": "2025-04-07",
       "fecha_limite": "",
-      "pbl": 392.0,
-      "adjudicacion": 392.0,
-      "baja": 0.0,
-      "adjudicatario": "EDITORIAL IPARRAGIRRE S.A.",
-      "licitadores": 1,
+      "pbl": 0.0,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/insercion-anuncio-deia-aprobacion-inicial-plan-especial-ordenacion-urbana-ua6/webkpe00-kpesimpc/es/"
     },
     {
       "id": "2025/007",
       "titulo": "Inserción de anuncio en Berria de aprobación inicial de Plan Especial de Ordenación Urbana UA7.",
       "organismo": "Ayuntamiento de Lezama",
-      "territorio": "Bizkaia",
+      "territorio": "Euskadi (Autonómico)",
       "tipo": "Urbanismo y Planeamiento",
       "cpv": "71200000",
       "estado": "Adjudicada",
@@ -28457,18 +28533,18 @@
       "es_menor": true,
       "fecha": "2025-04-07",
       "fecha_limite": "",
-      "pbl": 360.0,
-      "adjudicacion": 360.0,
-      "baja": 0.0,
-      "adjudicatario": "IRAGARRI S.L.",
-      "licitadores": 1,
+      "pbl": 0.0,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/insercion-anuncio-berria-aprobacion-inicial-plan-especial-ordenacion-urbana-ua7/webkpe00-kpesimpc/es/"
     },
     {
       "id": "2025/051",
       "titulo": "Curso para arquitecto técnico \"Certificados electrónicos y firma digital: utilización y oportunidades\" el 31 enero.",
       "organismo": "Ayuntamiento de Lezama",
-      "territorio": "Bizkaia",
+      "territorio": "Euskadi (Autonómico)",
       "tipo": "Redacción de Proyecto",
       "cpv": "71200000",
       "estado": "Adjudicada",
@@ -28476,11 +28552,11 @@
       "es_menor": true,
       "fecha": "2025-04-07",
       "fecha_limite": "",
-      "pbl": 33.84,
-      "adjudicacion": 33.84,
-      "baja": 0.0,
-      "adjudicatario": "IVAP",
-      "licitadores": 1,
+      "pbl": 0.0,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/curso-arquitecto-tecnico-certificados-electronicos-y-firma-digital-utilizacion-y-oportunidades-31-enero/webkpe00-kpesimpc/es/"
     },
     {
@@ -28495,11 +28571,11 @@
       "es_menor": true,
       "fecha": "2025-04-07",
       "fecha_limite": "",
-      "pbl": 14945.0,
-      "adjudicacion": 14945.0,
-      "baja": 0.0,
-      "adjudicatario": "VELASCO MURILLO ASOCIADOS S.L.",
-      "licitadores": 1,
+      "pbl": 0.0,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/aprobar-adjudicacion-contrato-menor-del-trabajo-levantamiento-topografico-elaboracion-planimetrias-y-redaccion-del-proyecto-basico-obras-torre-palacio-guevara/webkpe00-kpesimpc/es/"
     },
     {
@@ -33918,7 +33994,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-direccion-obra-del-derribo-del-pabellon-invernadero-direccion-general-osakidetza/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "2743600078164341835",
+      "id": "8698449955304974680",
       "titulo": "Análisis de alternativas y redacción de proyecto para la reparación del Polígono Industrial Goiain",
       "organismo": "Alava Agencia de Desarrollo, S.A.",
       "territorio": "Álava",
@@ -35077,7 +35153,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-y-direccion-facultativa-proyecto-acera-bici-bi-4105/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "4963128523677131763",
+      "id": "8550036250998016645",
       "titulo": "Servicio redacción de proyecto de bidegorri en Eloisa Artaza",
       "organismo": "Ayuntamiento de Gorliz",
       "territorio": "Bizkaia",
@@ -40207,7 +40283,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-del-proyecto-y-direccion-obra-reforma-primera-planta-haurreskola-barrundia/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "4230812987751123789",
+      "id": "3743523422456711637",
       "titulo": "Redacción del plan especial, programa de actuación urbanizadora, proyecto de reparcelación y proyecto de urbanización del área integrada AI 1 Boriñaur",
       "organismo": "Ayuntamiento de Amurrio",
       "territorio": "Álava",
@@ -45660,7 +45736,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-direccion-y-ejecucion-obra-implantacion-sistema-geointercambio-su-puesta-servicio-optimizacion-y-su-mantenimiento-edificio-sede-servicios-centrales-lanbide-servicio-vasco-empleo-vitoria-gasteiz/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "5182279372617327473",
+      "id": "3373670279303795927",
       "titulo": "Dirección de obra del Proyecto de Urbanización del ámbito Urbanístico LO-01Ciudad Jardín de Loiola",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -45907,7 +45983,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-del-proyecto-ejecucion-infraestructuras-recarga-electricas-centros-del-departamento-seguridad-dentro-del-marco-del-plan-recuperacion-transformacion-y-resiliencia-financiado-union-europe-nextgenerationeu/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "1201161780313987014",
+      "id": "5356998603773456592",
       "titulo": "Plan General Revisión",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -47389,7 +47465,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-ejecucion-direccion-facultativa-y-coordinacion-seguridad-y-salud-rehabilitacion-envolvente-termica-del-edificio-maternoinfantil-del-hospital-donostia/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "2630368391924261862",
+      "id": "7271779301213719638",
       "titulo": "Redacción del Plan Especial de Ordenación Urbana. 400 VPP. Área Playa de vías Amara-Easo. Donostia.",
       "organismo": "Gobierno Vasco",
       "territorio": "Gipuzkoa",
@@ -59378,7 +59454,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-ejecucion-direccion-facultativa-y-coordinacion-seguridad-y-salud-del-nuevo-centro-salud-loiola/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "8376670756795580680",
+      "id": "7921328340093147502",
       "titulo": "REDACCIÓN DEL PROYECTO DE REFORMA DEL GARBIGUNE DE AZKOITIA Y LA DIRECCIÓN DE OBRA",
       "organismo": "Mancomunidad de Urola Erdia",
       "territorio": "Gipuzkoa",
@@ -62285,7 +62361,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/obras-del-proyecto-ejecucion-reforma-y-ampliacion-del-centro-residencial-san-jose-azkoitia/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "8727678295874654612",
+      "id": "1365328339660750029",
       "titulo": "Obras correspondientes al proyecto de ejecución de Villa Salia",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -62323,7 +62399,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/patrocinio-actividades-colaboracion-instituto-arquitectura-euskadi-talleres-y-actividades-didacticas-2023/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "1365629255102539779",
+      "id": "6861487058990400842",
       "titulo": "Proyecto de urbanización de la plaza Jesús María Alkain",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -62342,7 +62418,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/proyecto-urbanizacion-plaza-jesus-maria-alkain/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "8805462440300941148",
+      "id": "3602133710046526820",
       "titulo": "Revisión del Plan General",
       "organismo": "Ayuntamiento de Donostia/San Sebastián",
       "territorio": "Gipuzkoa",
@@ -64014,7 +64090,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/la-rehabilitacion-del-antiguo-mercado-abastos-amurrio-acuerdo-al-proyecto-obras-rehabilitacion-del-edificio-foru-kalea-9-como-centro-sociocultural-redactado-arzanegi-arquitectura-s-l-p-direccion-servicios-tecnicos-municipales/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "5625071699631259105",
+      "id": "5351294369207070915",
       "titulo": "Redacción de anteproyecto de \"Rehabilitación de los edificios existentes en la parcela catastral 383 del Polígono 1 de Berantevilla\"",
       "organismo": "Ayuntamiento de Berantevilla",
       "territorio": "Euskadi (Autonómico)",
@@ -64888,7 +64964,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/diseno-redaccion-proyecto-y-construccion-pumptrack-calles-butroi-y-larrabarri-municipio-derio/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "4592332214993189992",
+      "id": "8449894196832106756",
       "titulo": "Redacción del informe del diagnóstico del estado de la red de saneamiento del Polígono Industrial Goiain, municipio de Legutio y del proyecto básico de reparación.",
       "organismo": "Alava Agencia de Desarrollo, S.A.",
       "territorio": "Álava",
@@ -64907,7 +64983,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-del-informe-diagnostico-del-estado-red-saneamiento-del-poligono-industrial-goiain-municipio-legutio-y-del-proyecto-basico-reparacion/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "1737448320558752779",
+      "id": "7347038079159309814",
       "titulo": "Redacción del proyecto constructivo de pretratamiento y decantador primario de la depuradora existente y del proyecto básico de la nueva depuradora en el Polígono Industrial Goiain, municipio de Legutio.",
       "organismo": "Alava Agencia de Desarrollo, S.A.",
       "territorio": "Álava",
@@ -69182,25 +69258,6 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/proyecto-urbanizacion-calle-nicolas-ormaechea-6-y-obras-externas-ue-1-del-ari-txabarri-ei-sol-sestao/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "2022/CO_SSER/0027",
-      "titulo": "Redacción de proyecto de reparación de nichos y reforma de urbanización en varias manzanas del cementerio de El Salvador, y dirección facultativa de las obras correspondientes.",
-      "organismo": "Ayuntamiento de Vitoria-Gasteiz",
-      "territorio": "Álava",
-      "tipo": "Urbanismo y Planeamiento",
-      "cpv": "71200000",
-      "estado": "Adjudicada",
-      "estado_oficial": "Formalización del contrato",
-      "es_menor": false,
-      "fecha": "2022-04-13",
-      "fecha_limite": "2022-05-02",
-      "pbl": 0.0,
-      "adjudicacion": null,
-      "baja": null,
-      "adjudicatario": null,
-      "licitadores": null,
-      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-reparacion-nichos-y-reforma-urbanizacion-varias-manzanas-del-cementerio-salvador-y-direccion-facultativa-obras-correspondientes/webkpe00-kpesimpc/es/"
-    },
-    {
       "id": "SE/10/22",
       "titulo": "Redacción del Proyecto de ejecución y Dirección facultativa de las obras del nuevo centro para el CEIP ISPASTER HLHI de Ispaster (Bizkaia)",
       "organismo": "Gobierno Vasco",
@@ -69218,6 +69275,25 @@
       "adjudicatario": null,
       "licitadores": null,
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-del-proyecto-ejecucion-y-direccion-facultativa-obras-del-nuevo-centro-ceip-ispaster-hlhi-ispaster-bizkaia/webkpe00-kpesimpc/es/"
+    },
+    {
+      "id": "2022/CO_SSER/0027",
+      "titulo": "Redacción de proyecto de reparación de nichos y reforma de urbanización en varias manzanas del cementerio de El Salvador, y dirección facultativa de las obras correspondientes.",
+      "organismo": "Ayuntamiento de Vitoria-Gasteiz",
+      "territorio": "Álava",
+      "tipo": "Urbanismo y Planeamiento",
+      "cpv": "71200000",
+      "estado": "Adjudicada",
+      "estado_oficial": "Formalización del contrato",
+      "es_menor": false,
+      "fecha": "2022-04-13",
+      "fecha_limite": "2022-05-02",
+      "pbl": 0.0,
+      "adjudicacion": null,
+      "baja": null,
+      "adjudicatario": null,
+      "licitadores": null,
+      "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/redaccion-proyecto-reparacion-nichos-y-reforma-urbanizacion-varias-manzanas-del-cementerio-salvador-y-direccion-facultativa-obras-correspondientes/webkpe00-kpesimpc/es/"
     },
     {
       "id": "2740",
@@ -69923,7 +69999,7 @@
       "enlace": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-direccion-obra-reurbanizacion-calle-santa-elena/webkpe00-kpesimpc/es/"
     },
     {
-      "id": "7958402566929218600",
+      "id": "7580898574284393486",
       "titulo": "Contratación de servicios de dirección de obra de instalaciones de televisión digital",
       "organismo": "ITELAZPI, S.A.",
       "territorio": "Euskadi (Autonómico)",
